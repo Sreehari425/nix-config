@@ -12,6 +12,7 @@
     # Desktop apps / IDEs
     code-cursor
     antigravity-ide
+    antigravity-hub
     devin-desktop
   ];
 }
