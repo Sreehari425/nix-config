@@ -14,5 +14,8 @@
     antigravity-ide
     antigravity-hub
     devin-desktop
+
+    docker-sbx
+
   ];
 }
