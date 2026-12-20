@@ -14,7 +14,7 @@
     antigravity-ide
     antigravity-hub
     devin-desktop
-
+    t3code
     docker-sbx
 
   ];
