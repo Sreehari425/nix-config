@@ -42,7 +42,7 @@ in
     antigravity-ide
     antigravity-hub
     devin-desktop
-    t3codePackage
+    # t3codePackage
     docker-sbx
   ];
 }
