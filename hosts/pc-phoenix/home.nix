@@ -1,6 +1,6 @@
 {
-  my.ai.ollama = {
-    enable = true;
-    vulkan = true;
-  };
+  # my.ai.ollama = {
+  #   enable = true;
+  #   vulkan = true;
+  # };
 }
