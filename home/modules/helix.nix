@@ -27,10 +27,7 @@
         indent-guides.render = true;
         file-picker.hidden = false;
       };
-      keys.insert = {
-        C-l = "inline_completion_accept";
-        C-e = "inline_completion_dismiss";
-      };
+      # keys.insert = { C-l = "inline_completion_accept"; C-e = "inline_completion_dismiss"; };
 
     };
     languages = {
@@ -67,21 +64,21 @@
         #   };
         # };
 
-        copilot = {
-          command = "copilot-language-server";
-          args = [ "--stdio" ];
+        # copilot = {
+        #   command = "copilot-language-server";
+        #   args = [ "--stdio" ];
 
-          config = {
-            editorInfo = {
-              name = "Helix";
-              version = "25.01";
-            };
-            editorPluginInfo = {
-              name = "helix-copilot";
-              version = "0.1.0";
-            };
-          };
-        };
+        #   config = {
+        #     editorInfo = {
+        #       name = "Helix";
+        #       version = "25.01";
+        #     };
+        #     editorPluginInfo = {
+        #       name = "helix-copilot";
+        #       version = "0.1.0";
+        #     };
+        #   };
+        # };
       };
       language = [
         {
